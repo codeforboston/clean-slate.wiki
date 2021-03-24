@@ -1,7 +1,9 @@
 _**This doc is for:** anyone handling project management tasks._
 
-# Full Team and Project Management Tasks
+# Project Management Tasks and Documentation
 The [Full team board](https://github.com/codeforboston/clean-slate/projects/1) is being used to track full team and project management tasks. This might include keeping an eye on external initiatives or tasks that affect the way the full Clean Slate team operates.
+
+The [Project Management](https://drive.google.com/drive/folders/1v6hJlXfcDF4TkSauCrW-Pkyhvpqf7oTA) folder in Google Drive contains documents related to project management.
 
 # Weekly Tasks
 ## Hack Night
