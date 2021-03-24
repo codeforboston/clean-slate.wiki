@@ -1,5 +1,8 @@
 _**This doc is for:** anyone handling project management tasks._
 
+# Full Team and Project Management Tasks
+The [Full team board](https://github.com/codeforboston/clean-slate/projects/1) is being used to track full team and project management tasks. This might include keeping an eye on external initiatives or tasks that affect the way the full Clean Slate team operates.
+
 # Weekly Tasks
 ## Hack Night
 1. In Slack, check the #clean-slate channel for any agenda items. Items maybe be threads attached to the messages auto-posted by Weekly Meetup Prep.
