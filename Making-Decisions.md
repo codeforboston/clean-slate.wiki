@@ -32,7 +32,7 @@ When we need to make a decision or want to suggest a change, we start with a **p
 1. Read the contents of the template so you can do everything it describes.
 1. In Slack, make a proposal post in the appropriate channel (#clean-slate, #clean-slate-app, or #clean-slate-data). Use the format shown in the [detailed doc](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing) mentioned earlier or copy other Slack proposals. Include:
    1. A feedback due date at least one week away
-   1. A finger chart (as in that [detailed doc](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing) or previous proposals)
+   1. A finger chart (as in that [detailed doc](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit#bookmark=id.b37afuk5cj8n) or previous proposals)
    1. A link to the issue.
 
 Pin the post to the channel. 
