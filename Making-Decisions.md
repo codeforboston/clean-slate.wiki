@@ -53,4 +53,4 @@ For many kinds of decisions, we need to make an issue recording that decision an
 
 ## Examples
 
-To see examples, you can look at our [open and past proposals](https://github.com/codeforboston/clean-slate/labels/proposal) or [just decisions](https://github.com/codeforboston/clean-slate/issues?q=label%3Aproposal+is%3Aclosed).
+To see examples, you can look at some [past proposals](https://github.com/codeforboston/clean-slate-data/issues?q=is%3Aissue+label%3Aproposal+is%3Aclosed).
