@@ -1,4 +1,4 @@
-_**This doc is for:** Folks needing a quick reminder of how to vote to make group decisions._
+_**This doc is for:** Folks needing a quick reminder of how to give input about group decisions._
 
 ---
 
@@ -18,11 +18,13 @@ Our **fist-to-five** check-in helps us understand if we need a deeper conversati
 
 ## Quick process description
 
-As a group, we agreed to our own flavor of fist-to-five decision making practices. See the [fist-to-five documentation for details](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing)
+As a group, we agreed to our own flavor of fist-to-five decision making practices. GitHub is included in this process. See the [fist-to-five documentation for details](https://docs.google.com/document/d/11giWqZQnPN0eLyezpv8KNDTSUnuDlda6bnlv11ebmN8/edit?usp=sharing).
 
 When we need to make a decision or want to suggest a change, we start with a **proposal**. If it's just a small thing, we just say it or post something informal in Slack asking for a "fist-to-5" on it to see where people are at. If it's something bigger, we make a "formal" proposal:
 
 ### Creating a formal Proposal
+
+_A formal proposal is not always necessary._
 
 1. Create an issue through this [issue template](https://github.com/codeforboston/clean-slate/issues/new?assignees=&labels=proposal&template=proposal-template.md&title=PROPOSAL%3A+Short+description+of+proposal).
 1. It will already have a 'proposal' label
